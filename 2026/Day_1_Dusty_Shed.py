@@ -12,7 +12,14 @@ for i in id_num:
     else:
         counts[i]=1
 
+# part -1 most common
 sorted_counts = {k:v for k,v in (sorted(counts.items(), key = lambda item: item[1],reverse=True))}
+all_product = list(sorted_counts.keys())
+top_3_p = all_product[0] * all_product[1] * all_product[2]
+print(top_3_p)
+
+# part -2 least common
+sorted_counts = {k:v for k,v in (sorted(counts.items(), key = lambda item: item[1],reverse=False))}
 all_product = list(sorted_counts.keys())
 top_3_p = all_product[0] * all_product[1] * all_product[2]
 print(top_3_p)
