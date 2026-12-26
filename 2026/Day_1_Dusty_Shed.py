@@ -1,12 +1,6 @@
-from get_input import fetch_input
-
 import sys
 
-id_str:str = fetch_input(2026,1)
-id_num = id_str.splitlines()
-
 id_num = sys.stdin.read().splitlines()
-
 counts = {}
 
 for i in id_num:
@@ -23,7 +17,5 @@ top_3_p = all_product[0] * all_product[1] * all_product[2]
 print(top_3_p)
 
 # part -2 least common
-sorted_counts = dict(sorted(counts.items(), key = lambda item: item[1],reverse=False))
-all_product = list(sorted_counts.keys())
-top_3_p = all_product[0] * all_product[1] * all_product[2]
-print(top_3_p)
+bot_3_p = all_product[-1] * all_product[-2] * all_product[-3]
+print(bot_3_p)
