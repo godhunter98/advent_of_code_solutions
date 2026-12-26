@@ -1,0 +1,18 @@
+from get_input import fetch_input
+
+id_str:str = fetch_input(2026,1)
+id_num = id_str.splitlines()
+
+counts = {}
+
+for i in id_num:
+    i = int(i)
+    if i in counts:
+        counts[i]+=1
+    else:
+        counts[i]=1
+
+sorted_counts = {k:v for k,v in (sorted(counts.items(), key = lambda item: item[1],reverse=True))}
+all_product = list(sorted_counts.keys())
+top_3_p = all_product[0] * all_product[1] * all_product[2]
+print(top_3_p)

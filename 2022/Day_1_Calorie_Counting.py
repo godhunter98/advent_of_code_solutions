@@ -25,4 +25,4 @@ print("Part-2 Answer")
 top3 = sorted(total_cals,reverse=True)[:3]
 print("Total of Top 3 calories: ",sum(top3))
 print()
-        
+         
